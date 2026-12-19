@@ -1,0 +1,73 @@
+{
+  "export": {
+    "type": "image/png",
+    "width": 80,
+    "height": 60,
+    "pixel": [
+      71,
+      138,
+      205,
+      255
+    ],
+    "white": 113
+  },
+  "layouts": [
+    {
+      "width": 320,
+      "height": 320,
+      "overflow": false,
+      "navBottom": 320,
+      "stageHeight": 56,
+      "topWidth": 320
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "overflow": false,
+      "navBottom": 636,
+      "stageHeight": 247,
+      "topWidth": 320
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "navBottom": 796,
+      "stageHeight": 335,
+      "topWidth": 360
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "overflow": false,
+      "navBottom": 911,
+      "stageHeight": 398.25,
+      "topWidth": 412
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "navBottom": 1020,
+      "stageHeight": 458.203125,
+      "topWidth": 768
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "navBottom": 756,
+      "stageHeight": 600,
+      "topWidth": 1024
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "overflow": false,
+      "navBottom": 348,
+      "stageHeight": 218,
+      "topWidth": 800
+    }
+  ],
+  "errors": []
+}

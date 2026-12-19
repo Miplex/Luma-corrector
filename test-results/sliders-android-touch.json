@@ -1,0 +1,51 @@
+{
+  "processRestart": true,
+  "sensitivityRestart": true,
+  "sensitivityPresets": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "osTouch": true,
+  "trackIgnored": true,
+  "verticalGestureIgnored": true,
+  "values": [
+    {
+      "size": 18,
+      "value": 64
+    },
+    {
+      "size": 22,
+      "value": 64
+    },
+    {
+      "size": 28,
+      "value": 65
+    },
+    {
+      "size": 34,
+      "value": 65
+    },
+    {
+      "size": 22,
+      "padding": 0,
+      "value": 64
+    },
+    {
+      "size": 22,
+      "padding": 4,
+      "value": 65
+    },
+    {
+      "size": 22,
+      "padding": 8,
+      "value": 65
+    },
+    {
+      "size": 22,
+      "padding": 12,
+      "value": 64
+    }
+  ]
+}

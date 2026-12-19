@@ -1,0 +1,11 @@
+{
+  "offline": true,
+  "import": true,
+  "font": true,
+  "colorPicker": true,
+  "export": true,
+  "overlaySceneStable": true,
+  "resizedViewportFallbackStable": true,
+  "bufferWrites": 0,
+  "errors": []
+}

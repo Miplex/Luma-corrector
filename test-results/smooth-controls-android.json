@@ -1,0 +1,116 @@
+{
+  "combinations": [
+    {
+      "size": 18,
+      "padding": 0
+    },
+    {
+      "size": 18,
+      "padding": 4
+    },
+    {
+      "size": 18,
+      "padding": 8
+    },
+    {
+      "size": 18,
+      "padding": 12
+    },
+    {
+      "size": 22,
+      "padding": 0
+    },
+    {
+      "size": 22,
+      "padding": 4
+    },
+    {
+      "size": 22,
+      "padding": 8
+    },
+    {
+      "size": 22,
+      "padding": 12
+    },
+    {
+      "size": 28,
+      "padding": 0
+    },
+    {
+      "size": 28,
+      "padding": 4
+    },
+    {
+      "size": 28,
+      "padding": 8
+    },
+    {
+      "size": 28,
+      "padding": 12
+    },
+    {
+      "size": 34,
+      "padding": 0
+    },
+    {
+      "size": 34,
+      "padding": 4
+    },
+    {
+      "size": 34,
+      "padding": 8
+    },
+    {
+      "size": 34,
+      "padding": 12
+    }
+  ],
+  "persisted": true,
+  "liveRotation": true,
+  "quarters": [
+    "right",
+    "half-turn",
+    "three-turn"
+  ],
+  "modes": [
+    {
+      "mode": "expanded",
+      "height": 606.4761657714844
+    },
+    {
+      "mode": "full",
+      "height": 797.9999923706055
+    },
+    {
+      "mode": "compact",
+      "height": 190
+    },
+    {
+      "mode": "normal",
+      "height": 362.6964111328125
+    }
+  ],
+  "panelDrag": true,
+  "sceneStable": true,
+  "history": true,
+  "metrics": {
+    "frames": 40,
+    "meanMs": 43.825,
+    "p95Ms": 59.60000000009313,
+    "sourceSize": [
+      4000,
+      3000
+    ],
+    "backend": "webgl2",
+    "during": {
+      "stats": {
+        "sources": 0,
+        "requests": 40,
+        "responses": 40
+      },
+      "inputs": 39,
+      "value": 34
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,63 @@
+{
+  "available": true,
+  "cases": [
+    {
+      "name": "neutral",
+      "maxError": 0
+    },
+    {
+      "name": "exposure",
+      "maxError": 0
+    },
+    {
+      "name": "brightness",
+      "maxError": 0
+    },
+    {
+      "name": "contrast",
+      "maxError": 0
+    },
+    {
+      "name": "highlights",
+      "maxError": 0
+    },
+    {
+      "name": "shadows",
+      "maxError": 0
+    },
+    {
+      "name": "whites",
+      "maxError": 0
+    },
+    {
+      "name": "blacks",
+      "maxError": 0
+    },
+    {
+      "name": "temperature",
+      "maxError": 0
+    },
+    {
+      "name": "tint",
+      "maxError": 0
+    },
+    {
+      "name": "saturation",
+      "maxError": 0
+    },
+    {
+      "name": "vibrance",
+      "maxError": 0
+    },
+    {
+      "name": "hue",
+      "maxError": 0
+    },
+    {
+      "name": "mixed",
+      "maxError": 0
+    }
+  ],
+  "transparencyBackend": "cpu",
+  "alpha": 128
+}

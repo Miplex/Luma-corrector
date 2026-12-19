@@ -1,0 +1,10 @@
+{
+  "appId": "com.luma.photocorrector",
+  "appName": "Luma Photo Editor",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable"
+    }
+  }
+}

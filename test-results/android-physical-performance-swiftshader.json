@@ -1,0 +1,8 @@
+{
+  "frames": 25,
+  "meanMs": 60,
+  "p95Ms": 83.39999999999782,
+  "backend": "webgl2",
+  "value": "41",
+  "emulatorGraphics": "SwiftShader"
+}

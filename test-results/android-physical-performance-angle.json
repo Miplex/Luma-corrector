@@ -1,0 +1,8 @@
+{
+  "frames": 35,
+  "meanMs": 43.334285714285635,
+  "p95Ms": 83.19999999999709,
+  "backend": "webgl2",
+  "value": "16.3",
+  "parameter": "angle"
+}

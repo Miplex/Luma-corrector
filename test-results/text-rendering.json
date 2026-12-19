@@ -1,0 +1,82 @@
+[
+  {
+    "font": "Inter",
+    "italic": false,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 155384,
+    "previewMeanDelta": 0.3345902777777778
+  },
+  {
+    "font": "Inter",
+    "italic": true,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 155463,
+    "previewMeanDelta": 0.3530347222222222
+  },
+  {
+    "font": "Lora",
+    "italic": false,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 164454,
+    "previewMeanDelta": 0.37695833333333334
+  },
+  {
+    "font": "Lora",
+    "italic": true,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 164117,
+    "previewMeanDelta": 0.3910416666666667
+  },
+  {
+    "font": "Playfair Display",
+    "italic": false,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 162644,
+    "previewMeanDelta": 0.35578125
+  },
+  {
+    "font": "Playfair Display",
+    "italic": true,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 163630,
+    "previewMeanDelta": 0.38634375
+  },
+  {
+    "font": "Caveat",
+    "italic": false,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 121998,
+    "previewMeanDelta": 0.2609444444444444
+  },
+  {
+    "font": "Caveat",
+    "italic": true,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 122802,
+    "previewMeanDelta": 0.27441319444444445
+  },
+  {
+    "font": "Roboto Mono",
+    "italic": false,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 187276,
+    "previewMeanDelta": 0.38086458333333334
+  },
+  {
+    "font": "Roboto Mono",
+    "italic": true,
+    "mismatch": 0,
+    "maxDelta": 0,
+    "changed": 183732,
+    "previewMeanDelta": 0.4115520833333333
+  }
+]

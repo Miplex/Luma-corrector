@@ -1,0 +1,71 @@
+{
+  "tools": [
+    "light",
+    "color",
+    "crop",
+    "transform",
+    "text",
+    "shapes",
+    "filter",
+    "auto",
+    "heal"
+  ],
+  "apply": true,
+  "cancel": true,
+  "reset": true,
+  "history": true,
+  "healingPixelRestoration": true,
+  "export": true,
+  "layouts": [
+    {
+      "width": 320,
+      "height": 480,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "scroll": true,
+      "visible": true,
+      "noOverlap": true
+    }
+  ],
+  "errors": []
+}

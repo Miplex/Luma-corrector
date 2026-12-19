@@ -1,0 +1,27 @@
+{
+  "equal": true,
+  "alpha": 0,
+  "fallbackTicks": 11,
+  "jpegAlpha": 255,
+  "jpegWhite": [
+    255,
+    255,
+    255
+  ],
+  "webpAlpha": 0,
+  "rotated": {
+    "w": 60,
+    "h": 80
+  },
+  "orientation": {
+    "w": 60,
+    "h": 80
+  },
+  "large": {
+    "width": 8000,
+    "height": 6000,
+    "bytes": 282010,
+    "ms": 2248,
+    "ticks": 213
+  }
+}

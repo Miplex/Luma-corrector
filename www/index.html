@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content"><meta name="theme-color" content="#fafafa"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png"><title data-i18n="ui.lumaPhotoEditor"></title><link rel="stylesheet" href="./style.css"></head>
+<body inert>
+<header class="top">
+ <div class="top-left"><button id="back" aria-label="" data-i18n-aria-label="ui.closePhoto" title="" data-i18n-title="ui.backToImport"></button><span id="tool-title">Luma</span></div>
+ <div class="top-tools"><button id="open" title="" data-i18n-title="ui.openImage"><span data-i18n="ui.open"></span></button><div class="edit-tools" hidden><button id="undo" aria-label="" data-i18n-aria-label="ui.undo" title="Ctrl+Z"></button><button id="redo" aria-label="" data-i18n-aria-label="ui.redo" title="Ctrl+Shift+Z"></button><button id="compare" aria-label="" data-i18n-aria-label="ui.beforeAfter" aria-pressed="false" title="" data-i18n-title="ui.clickOrHoldToCompare"></button></div></div>
+ <div class="top-right"><button id="export" hidden aria-label="" data-i18n-aria-label="ui.export"></button><button id="more" aria-label="" data-i18n-aria-label="ui.moreOptions" aria-expanded="false"></button></div>
+ <div id="more-menu" hidden><button id="settings" data-i18n="settings.title">Settings</button><button id="theme"><span data-i18n="ui.lightDarkTheme"></span></button><button id="share"><span data-i18n="ui.sharePhoto"></span></button><button id="reset"><span data-i18n="ui.resetAllEdits"></span></button></div>
+</header>
+<main>
+<section id="welcome">
+  <div class="landing"><span class="eyebrow"><i></i><span data-i18n="ui.editWithoutCloudUploads"></span></span>
+  <h1><span data-i18n="ui.aNewLight"></span><br><em><span data-i18n="ui.yourPerspective"></span></em></h1>
+  <p><span data-i18n="ui.lightColourAndLittleDetailsKeepYourPhotograph"></span></p>
+  <button id="drop" class="drop"><strong><span data-i18n="ui.openPhoto"></span></strong><small><span data-i18n="ui.orDropItHereJpegPngWebp"></span></small></button>
+  <button id="demo" class="demo"><span data-i18n="ui.tryAnExample"></span></button>
+  </div>
+</section>
+<section id="editor" hidden>
+  <div class="workspace">
+    <div class="filebar"><div><span id="filename"></span> <span id="original-size"></span></div><span id="badge" hidden><span data-i18n="ui.original2"></span></span></div>
+    <div id="stage" class="stage"><canvas id="view" tabindex="0" aria-label="" data-i18n-aria-label="ui.photoWorkspace"></canvas></div>
+    <div class="viewbar">
+      <span id="status" role="status" aria-live="polite"></span>
+      <div class="zoom"><button id="zoom-out" aria-label="" data-i18n-aria-label="ui.zoomOut">−</button><button id="fit" title="" data-i18n-title="ui.fitImage"><span data-i18n="ui.fit"></span></button><button id="zoom-in" aria-label="" data-i18n-aria-label="ui.zoomIn">+</button><output id="zoom-label"></output></div>
+    </div>
+  </div>
+  <aside class="panel" aria-label="" data-i18n-aria-label="ui.toolPanel">
+    <nav id="tools" aria-label="" data-i18n-aria-label="ui.tools"></nav>
+    <div id="auto-panel" class="tool" hidden><h2><span data-i18n="ui.naturalLight"></span></h2><p><span data-i18n="ui.openUpShadowsPreserveHighlightsAndAddColour"></span></p><button id="auto-apply" class="primary"><span data-i18n="ui.autoEnhance"></span></button></div>
+    <div id="filter-panel" class="tool" hidden><h2><span data-i18n="ui.filters"></span></h2><div id="presets" class="presets"></div><p><span data-i18n="ui.filtersAdjustLightAndColourSettingsYouCan"></span></p></div>
+    <div id="light-panel" class="tool" hidden><div class="panel-heading"><h2><span data-i18n="ui.light"></span></h2><button data-reset-group="light"><span data-i18n="ui.reset"></span></button></div><div id="light-controls"></div></div>
+    <div id="color-panel" class="tool" hidden><div class="panel-heading"><h2><span data-i18n="ui.colour"></span></h2><button data-reset-group="color"><span data-i18n="ui.reset"></span></button></div><div id="color-controls"></div></div>
+    <div id="text-panel" class="tool" hidden></div>
+    <div id="shapes-panel" class="tool" hidden><h2><span data-i18n="ui.shapes"></span></h2><div class="row"><button data-shape="circle"><span data-i18n="ui.circle"></span></button><button data-shape="rect"><span data-i18n="ui.square"></span></button><button data-shape="line"><span data-i18n="ui.line"></span></button></div><div id="shape-properties" hidden><label><span data-i18n="ui.colour"></span><button type="button" id="shape-color"></button></label><label><span data-i18n="ui.fill"></span><input id="shape-fill" type="checkbox"></label><div id="shape-sliders"></div><button id="delete-shape"><span data-i18n="ui.deleteShape"></span></button></div><p><span data-i18n="ui.selectAShapeOnThePhotoDragWith"></span></p></div>
+    <div id="heal-panel" class="tool">
+      <h2><span data-i18n="ui.healingBrush"></span></h2>
+      <p><span data-i18n="ui.paintOverASmallBlemishTheBrushFills"></span></p>
+      <label><span data-i18n="colors.brushOverlay"></span><button type="button" id="brush-color"></button></label>
+      <label><span data-i18n="ui.method"></span><select id="method"><option value="auto" data-i18n="ui.auto"></option><option value="smooth" data-i18n="ui.gradientsEdges"></option><option value="texture" data-i18n="ui.texture"></option></select></label>
+      <label><span data-i18n="ui.size"></span><output id="size-value"></output><input id="size" type="range" min="4" max="240" step="1" value="48"></label>
+      <label><span data-i18n="ui.hardness"></span><output id="hardness-value"></output><input id="hardness" type="range" min="0" max="100" value="76"></label>
+      <label><span data-i18n="ui.strength"></span><output id="opacity-value"></output><input id="opacity" type="range" min="0" max="100" value="100"></label>
+      <label><span data-i18n="ui.feather"></span><output id="feather-value"></output><input id="feather" type="range" min="0" max="100" value="23"></label>
+    </div>
+    <div id="crop-panel" class="tool" hidden>
+      <h2><span data-i18n="ui.crop"></span></h2><p><span data-i18n="ui.dragAnEdgeOrCornerArrowKeysMove"></span></p>
+      <label><span data-i18n="ui.aspectRatio"></span><select id="ratio"><option value="0" data-i18n="ui.free"></option><option value="original" data-i18n="ui.original"></option><option>1:1</option><option>4:3</option><option>3:4</option><option>16:9</option><option>9:16</option><option>3:2</option><option>2:3</option></select></label>
+      <div id="ratios" class="ratios"></div><div class="row"><button id="crop-rotate">↷ 90°</button></div><div id="crop-size" class="dim"></div>
+      <div class="row" hidden><button id="crop-reset"><span data-i18n="ui.reset"></span></button><button id="crop-cancel"><span data-i18n="ui.cancel"></span></button><button id="crop-apply" class="primary"><span data-i18n="ui.apply"></span></button></div>
+    </div>
+    <div id="transform-panel" class="tool" hidden>
+      <h2><span data-i18n="ui.rotateFlip"></span></h2>
+      <label><span data-i18n="ui.straighten"></span><output id="angle-value">0°</output><input id="angle" type="range" min="-45" max="45" step=".1" value="0"></label>
+      <div class="row"><button id="left">↶ 90°</button><button id="right">↷ 90°</button><button id="half-turn">180°</button><button id="three-turn">270°</button></div>
+      <div class="row"><button id="flip-x"><span data-i18n="ui.flipHorizontal"></span></button><button id="flip-y"><span data-i18n="ui.flipVertical"></span></button></div>
+    </div>
+    <div id="pan-panel" class="tool" hidden><h2><span data-i18n="ui.pan"></span></h2><p><span data-i18n="ui.dragTheImageScrollOrPinchToZoom"></span></p></div>
+
+  </aside>
+</section>
+</main>
+<input id="file" hidden type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+<dialog id="export-dialog"><form method="dialog" id="export-form"><div class="dialog-title"><h2><span data-i18n="ui.exportPhoto"></span></h2><button type="button" id="close-export" aria-label="" data-i18n-aria-label="ui.close" formnovalidate>×</button></div>
+<label><span data-i18n="ui.format"></span><select id="format"><option value="image/png" data-i18n="ui.pngLossless"></option><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option></select></label>
+<label id="quality-row"><span data-i18n="ui.quality"></span><output id="quality-value">92%</output><input id="quality" type="range" min="10" max="100" value="92"></label>
+<label><span data-i18n="ui.widthPx"></span><input id="export-width" type="number" min="1" max="16384"></label>
+<div class="dim" id="out-size"></div><p><span data-i18n="ui.theOriginalStaysUnchangedJpegReplacesTransparencyWith"></span></p>
+<div class="row"><button id="download" class="primary" type="button"><span data-i18n="ui.saveNewFile"></span></button></div><div id="export-status" role="status"></div></form></dialog>
+<dialog id="settings-dialog"><div class="dialog-title"><h2 data-i18n="settings.title">Settings</h2><button id="close-settings" data-i18n-aria-label="common.close" aria-label="Close">×</button></div><label><span data-i18n="settings.language">Language</span><select id="language"><option value="en">English</option><option value="ru" data-i18n="ui.russian"></option><option value="tr">Türkçe</option></select></label><section class="slider-settings" aria-labelledby="appearance-title"><h3 id="appearance-title" data-i18n="settings.appearance"></h3><fieldset><legend data-i18n="settings.sliderControls"></legend><label for="slider-thumb-size"><span data-i18n="settings.thumbSize"></span><output id="slider-thumb-value" for="slider-thumb-size">22 px</output></label><input id="slider-thumb-size" data-i18n-aria-label="settings.thumbSize" type="range" min="18" max="34" step="1" value="22"><div class="slider-size-labels" aria-hidden="true"><span>18</span><span>22</span><span>28</span><span>34 px</span></div><label for="slider-preview" data-i18n="settings.sliderPreview"></label><input id="slider-preview" data-i18n-aria-label="settings.sliderPreview" type="range" min="0" max="100" value="50"><button type="button" id="slider-thumb-reset" data-i18n="settings.resetThumb"></button></fieldset></section><section class="slider-settings"><h3 data-i18n="settings.controls"></h3><fieldset><legend data-i18n="settings.sensitivity"></legend><label for="slider-sensitivity"><span data-i18n="settings.sensitivity"></span><output id="slider-sensitivity-value">+4 px</output></label><select id="slider-sensitivity" data-i18n-aria-label="settings.sensitivity"><option value="0" data-i18n="sensitivity.low"></option><option value="4" data-i18n="sensitivity.normal"></option><option value="8" data-i18n="sensitivity.high"></option><option value="12" data-i18n="sensitivity.veryHigh"></option></select><label for="sensitivity-preview" data-i18n="sensitivity.preview"></label><div class="hit-preview"><input id="sensitivity-preview" type="range" min="0" max="100" value="50" data-i18n-aria-label="sensitivity.preview"></div></fieldset></section></dialog>
+<script type="module" src="./src/app.js"></script></body></html>

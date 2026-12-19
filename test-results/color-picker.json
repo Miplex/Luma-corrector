@@ -1,0 +1,20 @@
+{
+  "spectrum": true,
+  "hex": true,
+  "rgb": true,
+  "hsl": true,
+  "alpha": true,
+  "previousCancel": true,
+  "history": true,
+  "recent": true,
+  "savedPersistence": true,
+  "text": true,
+  "effects": true,
+  "shape": true,
+  "brushOverlay": true,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "errors": []
+}

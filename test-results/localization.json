@@ -1,0 +1,14 @@
+{
+  "languages": [
+    "en",
+    "ru",
+    "tr"
+  ],
+  "persistence": true,
+  "systemDefault": true,
+  "statePreserved": true,
+  "textEffects": true,
+  "fonts": 5,
+  "export": true,
+  "errors": []
+}

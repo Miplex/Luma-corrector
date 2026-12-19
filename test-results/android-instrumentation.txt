@@ -1,0 +1,3 @@
+Android 16 API 36.1 emulator
+com.luma.photocorrector.EditorInstrumentedTest:..
+OK (2 tests)
